@@ -1,0 +1,13 @@
+[Interface]
+# Get your private key from: curl -s -u token:YOUR_TOKEN https://api.nordvpn.com/v1/users/services/credentials
+PrivateKey = YOUR_NORDLYNX_PRIVATE_KEY_HERE
+Address = 10.5.0.2/16
+PostUp = echo 'nameserver 103.86.96.100' | sudo tee /etc/resolv.conf
+PostDown = echo 'nameserver 8.8.8.8' | sudo tee /etc/resolv.conf
+
+[Peer]
+# Get server info from NordVPN API - this is an example US server
+PublicKey = SERVER_PUBLIC_KEY_HERE
+AllowedIPs = 0.0.0.0/0
+Endpoint = SERVER_IP:51820
+PersistentKeepalive = 25

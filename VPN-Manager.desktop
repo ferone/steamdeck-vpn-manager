@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=VPN Manager
+Comment=Manage NordVPN WireGuard connection
+Exec=/home/deck/.local/bin/vpn-manager.py
+Icon=network-vpn
+Terminal=false
+Type=Application
+Categories=Network;

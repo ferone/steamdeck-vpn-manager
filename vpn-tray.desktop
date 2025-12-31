@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=VPN Tray
+Comment=NordVPN system tray icon
+Exec=/home/deck/.local/bin/vpn-tray.py
+Icon=network-vpn
+Terminal=false
+Type=Application
+Categories=Network;
+X-GNOME-Autostart-enabled=true
